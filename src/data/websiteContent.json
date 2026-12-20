@@ -1,0 +1,304 @@
+{
+  "companyAndContact": {
+    "brandName": "Aura & Bloom",
+    "tagline": "Boutique Event Planning & Styling",
+    "description": "Bespoke event planning, romantic floral artistry, and luxury celebration coordination across Southern California.",
+    "phone": "(800) 555-AURA (2872)",
+    "phoneRaw": "+18005552872",
+    "whatsappNo": "+1 (800) 555-2872",
+    "whatsappUrl": "https://wa.me/18005552872?text=Hi%20Aura%20%26%20Bloom,%20I'd%20love%20to%20inquire%20about%20event%20planning!",
+    "email": "hello@aurabloomevents.com",
+    "instagramId": "@aurabloomevents",
+    "instagramUrl": "https://instagram.com/aurabloomevents",
+    "pinterestId": "aurabloomevents",
+    "pinterestUrl": "https://pinterest.com/aurabloomevents",
+    "facebookId": "aurabloomevents",
+    "facebookUrl": "https://facebook.com/aurabloomevents",
+    "address": {
+      "street": "420 Rose Garden Blvd, Suite 300",
+      "city": "Santa Barbara",
+      "state": "CA",
+      "zip": "93101",
+      "formatted": "420 Rose Garden Blvd, Suite 300, Santa Barbara, CA 93101",
+      "serviceArea": "Santa Barbara & Los Angeles, CA"
+    },
+    "studioHours": {
+      "days": "Tue – Sat: 9:00 AM – 6:00 PM PST",
+      "note": "Consultations by Appointment"
+    },
+    "map": {
+      "locationQuery": "Santa Barbara, CA",
+      "embedUrl": "https://maps.google.com/maps?q=Santa%20Barbara,%20CA&t=&z=13&ie=UTF8&iwloc=&output=embed",
+      "directUrl": "https://maps.google.com/?q=Santa+Barbara,+CA"
+    }
+  },
+  "hero": {
+    "badge": "Boutique Event Planning & Styling",
+    "carouselSlides": [
+      {
+        "id": 1,
+        "image": "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=2000&q=85",
+        "badge": "Boutique Event Planning & Styling",
+        "title": "Turning Moments Into Beautiful Memories",
+        "subtitle": "Bespoke event planning and floral styling crafted with effortless grace.",
+        "alt": "Romantic pastel wedding ceremony floral arch",
+        "primaryCta": "Inquire for Your Date",
+        "secondaryCta": "Explore Our Work"
+      },
+      {
+        "id": 2,
+        "image": "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=2000&q=85",
+        "badge": "Weddings & Celebrations",
+        "title": "Exquisite Celebrations, Effortlessly Styled",
+        "subtitle": "Artisanal decor, warm atmospheres, and seamless coordination for your special day.",
+        "alt": "Candlelit floral tablescape and reception setup",
+        "primaryCta": "Inquire for Your Date",
+        "secondaryCta": "Explore Our Work"
+      },
+      {
+        "id": 3,
+        "image": "https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=2000&q=85",
+        "badge": "Birthdays & Milestones",
+        "title": "Joyful Gatherings Crafted With Love",
+        "subtitle": "Bringing warmth, pastel charm, and wonder to birthdays, baby showers, and parties.",
+        "alt": "Pastel balloons and floral birthday installation",
+        "primaryCta": "Inquire for Your Date",
+        "secondaryCta": "Explore Our Work"
+      },
+      {
+        "id": 4,
+        "image": "https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=2000&q=85",
+        "badge": "Intimate Soirées & Galas",
+        "title": "Memories That Last A Lifetime",
+        "subtitle": "Transforming your dream celebration into an unforgettable reality.",
+        "alt": "Warm fairy-lit outdoor garden dinner party",
+        "primaryCta": "Inquire for Your Date",
+        "secondaryCta": "Explore Our Work"
+      }
+    ]
+  },
+  "services": {
+    "sectionBadge": "Curated Event Services",
+    "sectionTitle": "Celebrations Tailored to Perfection",
+    "sectionSubtitle": "Whether an intimate gathering or a grand affair, our bespoke planning packages ensure every single detail is executed with effortless grace.",
+    "cards": [
+      {
+        "id": "weddings",
+        "title": "Weddings & Elopements",
+        "subtitle": "From intimate vow exchanges to grand receptions",
+        "description": "We orchestrate bespoke ceremonies with romantic floral designs, curated tablescapes, and seamless day-of coordination so you can cherish every magical second.",
+        "iconName": "HeartHandshake",
+        "image": "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1200&q=80",
+        "pastelBg": "pink",
+        "inclusions": [
+          "Comprehensive Timeline & Vendor Management",
+          "Artisanal Floral Arch & Centerpiece Styling",
+          "Table Scape Design & Custom Stationery",
+          "Rehearsal & Full Day-of Coordination"
+        ],
+        "startingPrice": "$3,200",
+        "popular": true
+      },
+      {
+        "id": "birthdays",
+        "title": "Birthday Celebrations",
+        "subtitle": "Milestone years, themed soirées, and joyful parties",
+        "description": "Create unforgettable birthday moments with show-stopping balloon installations, dessert bar styling, ambient lighting, and bespoke photo backdrops.",
+        "iconName": "Sparkles",
+        "image": "https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=1200&q=80",
+        "pastelBg": "peach",
+        "inclusions": [
+          "Custom Theme & Color Palette Direction",
+          "Organic Balloon Sculptures & Backdrops",
+          "Signature Cake & Dessert Table Styling",
+          "Live Entertainment & Music Booking"
+        ],
+        "startingPrice": "$1,400",
+        "popular": false
+      },
+      {
+        "id": "engagements",
+        "title": "Engagement Events",
+        "subtitle": "Surprise proposals and romantic cocktail dinners",
+        "description": "Celebrate the start of your forever with dreamy candlelit settings, floral walkways, champagne towers, and secret photographer coordination.",
+        "iconName": "Gem",
+        "image": "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=1200&q=80",
+        "pastelBg": "lavender",
+        "inclusions": [
+          "Secret Proposal Location Styling",
+          "Ambient Candle & Fairy Lighting Design",
+          "Champagne Tower & Welcome Bar Curation",
+          "Exclusive Venue Sourcing & Booking"
+        ],
+        "startingPrice": "$1,850",
+        "popular": false
+      },
+      {
+        "id": "baby-showers",
+        "title": "Baby Showers & Welcomes",
+        "subtitle": "Gentle, heartwarming gatherings for new beginnings",
+        "description": "Soft pastel wonderlands featuring cloud balloon clusters, floral teddy installations, gourmet grazing tables, and memorable guest interactive keepsakes.",
+        "iconName": "Baby",
+        "image": "https://images.unsplash.com/photo-1513151233558-d860c5398176?auto=format&fit=crop&w=1200&q=80",
+        "pastelBg": "pink",
+        "inclusions": [
+          "Gentle Pastel Styling & Themed Signage",
+          "Custom Welcome Arch & Floral Vignettes",
+          "Interactive Keepsake Station Setup",
+          "Sweet Treat & Refreshment Bar Coordination"
+        ],
+        "startingPrice": "$1,200",
+        "popular": true
+      },
+      {
+        "id": "corporate",
+        "title": "Corporate Events & Galas",
+        "subtitle": "Brand launches, seasonal parties, and award nights",
+        "description": "Elevate your corporate culture with polished, aesthetic networking receptions, branded stage backdrops, VIP catering coordination, and audio-visual flow.",
+        "iconName": "Building2",
+        "image": "https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=1200&q=80",
+        "pastelBg": "lavender",
+        "inclusions": [
+          "Brand-Aligned Decor & Stage Presentation",
+          "Multi-Course Catering & Beverage Flow",
+          "Audio/Visual & Lighting Engineering",
+          "RSVP & VIP Guest Logistics"
+        ],
+        "startingPrice": "$2,800",
+        "popular": false
+      },
+      {
+        "id": "special-celebrations",
+        "title": "Special Celebrations",
+        "subtitle": "Anniversaries, graduations, and intimate garden dinners",
+        "description": "Whether honoring 25 years of love or an intimate golden sunset garden party, we craft bespoke atmospheres that reflect your story.",
+        "iconName": "PartyPopper",
+        "image": "https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=1200&q=80",
+        "pastelBg": "cream",
+        "inclusions": [
+          "Lush Garden Tablescapes & Fine Linens",
+          "Custom Menu Cards & Personalized Favors",
+          "Acoustic Musician & Playlist Guidance",
+          "Setup, Styling & Post-Event Breakdown"
+        ],
+        "startingPrice": "$1,100",
+        "popular": false
+      }
+    ]
+  },
+  "gallery": {
+    "sectionBadge": "Visual Portfolio",
+    "sectionTitle": "Moments We've Brought to Life",
+    "sectionSubtitle": "Explore a curated selection of our favorite celebrations, romantic vows, whimsical birthdays, and bespoke setups.",
+    "categories": ["All", "Weddings", "Birthdays", "Baby Showers", "Engagements", "Tablescapes"],
+    "cards": [
+      {
+        "id": "gal-1",
+        "title": "Blush & Ivory Vineyard Wedding",
+        "category": "Weddings",
+        "image": "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1200&q=80",
+        "location": "Napa Valley, CA",
+        "date": "Spring 2025",
+        "description": "An open-air ceremony surrounded by rolling hills, featuring a circular rose arch and delicate blush chiffon runners.",
+        "attendees": "140 Guests",
+        "palette": ["#F4A6B8", "#FFF8F3", "#FFD6A5", "#7A6F6E"]
+      },
+      {
+        "id": "gal-2",
+        "title": "Pastel Dreams 30th Birthday Soirée",
+        "category": "Birthdays",
+        "image": "https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=1200&q=80",
+        "location": "Montecito Hills, CA",
+        "date": "Summer 2025",
+        "description": "An elegant outdoor sunset cocktail party with organic pastel pink and lavender balloon garlands and macaron towers.",
+        "attendees": "45 Guests",
+        "palette": ["#CDB4DB", "#F4A6B8", "#FFF8F3"]
+      },
+      {
+        "id": "gal-3",
+        "title": "Cloud Nine Pastel Baby Shower",
+        "category": "Baby Showers",
+        "image": "https://images.unsplash.com/photo-1513151233558-d860c5398176?auto=format&fit=crop&w=1200&q=80",
+        "location": "Pasadena Botanical Suite",
+        "date": "Autumn 2025",
+        "description": "A serene celebration with floating floral clouds, personalized mocktail bar, and custom baby wish tree.",
+        "attendees": "35 Guests",
+        "palette": ["#F4A6B8", "#CDB4DB", "#FFD6A5"]
+      },
+      {
+        "id": "gal-4",
+        "title": "Secret Garden Candlelit Engagement",
+        "category": "Engagements",
+        "image": "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=1200&q=80",
+        "location": "Malibu Coast Villa",
+        "date": "Sunset Session",
+        "description": "A surprise proposal framed by 200 glass pillar candles, a path of fresh peony petals, and a champagne lounge.",
+        "attendees": "2 + 20 Afterparty Guests",
+        "palette": ["#FFD6A5", "#FFF8F3", "#F4A6B8"]
+      },
+      {
+        "id": "gal-5",
+        "title": "Artisanal Pastel Spring Tablescape",
+        "category": "Tablescapes",
+        "image": "https://images.unsplash.com/photo-1532712938310-34cb3982ef74?auto=format&fit=crop&w=1200&q=80",
+        "location": "Santa Barbara Private Estate",
+        "date": "Spring 2025",
+        "description": "Hand-dyed linen napkins, gold flatware, ribbed glassware, and sprawling ranunculus centerpieces.",
+        "attendees": "60 Guests",
+        "palette": ["#F4A6B8", "#CDB4DB", "#FFF8F3"]
+      },
+      {
+        "id": "gal-6",
+        "title": "Annual Spring Gala & Charity Soirée",
+        "category": "Corporate",
+        "image": "https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=1200&q=80",
+        "location": "The Glass Pavilion, LA",
+        "date": "Winter 2025",
+        "description": "A refined corporate celebration featuring ambient lilac uplighting, acoustic quartet, and curated dinner settings.",
+        "attendees": "220 Guests",
+        "palette": ["#CDB4DB", "#4A3F3F", "#FFD6A5"]
+      },
+      {
+        "id": "gal-7",
+        "title": "Romantic Sunset Courtyard Dinner",
+        "category": "Weddings",
+        "image": "https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=1200&q=80",
+        "location": "Ojai Valley Inn",
+        "date": "Summer 2025",
+        "description": "An intimate wedding reception illuminated by draped fairy canopies and soft blush floral clusters.",
+        "attendees": "85 Guests",
+        "palette": ["#F4A6B8", "#FFD6A5", "#FFF8F3"]
+      },
+      {
+        "id": "gal-8",
+        "title": "Garden Tea Party 1st Birthday",
+        "category": "Birthdays",
+        "image": "https://images.unsplash.com/photo-1502635380703-cfed21882429?auto=format&fit=crop&w=1200&q=80",
+        "location": "Silver Lake Garden Home",
+        "date": "Spring 2025",
+        "description": "Miniature picnic benches, vintage teacup floral arrangements, and a soft peach ball pit for little ones.",
+        "attendees": "50 Guests",
+        "palette": ["#FFD6A5", "#F4A6B8", "#FFF8F3"]
+      },
+      {
+        "id": "gal-9",
+        "title": "Boho Chic Bridal Shower Brunch",
+        "category": "Weddings",
+        "image": "https://images.unsplash.com/photo-1469371670807-013ccf25f16a?auto=format&fit=crop&w=1200&q=80",
+        "location": "Laguna Beach Terrace",
+        "date": "Summer 2025",
+        "description": "Pampas grass accents, blush velvet cushions, mimosa station, and calligraphy place cards.",
+        "attendees": "28 Guests",
+        "palette": ["#FFD6A5", "#F4A6B8", "#CDB4DB"]
+      }
+    ]
+  },
+  "about": {
+    "badge": "About Our Studio",
+    "headline": "Crafting Unforgettable Celebrations with Heart & Artistry",
+    "leadParagraph": "At Aura & Bloom, we believe every milestone in life deserves to be celebrated with genuine joy, effortless elegance, and seamless ease. We are a full-service boutique event planning and styling studio specializing in weddings, birthdays, baby showers, and intimate gatherings.",
+    "secondaryParagraph": "Founded on a shared love for storytelling and artisanal design, our team handles everything from bespoke theme development and floral decor to complete day-of coordination. We take the stress out of planning so you can immerse yourself in the magic of your special day.",
+    "image": "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=1200&q=85",
+    "caption": "Curating moments that linger long after the music fades."
+  }
+}

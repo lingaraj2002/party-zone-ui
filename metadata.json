@@ -1,0 +1,6 @@
+{
+  "name": "Aura & Bloom Event Planning",
+  "description": "A modern, elegant, and responsive Event Management and Planning website featuring boutique pastel styling, full-screen background carousel, curated gallery, services showcase, and inquiry booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
